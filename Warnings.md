@@ -1,0 +1,5 @@
+* If you’re considering TCM, be sure to discuss this with your health care providers. Don’t use TCM to replace or delay seeking conventional care. 
+* If you have a health condition, talk with your health care provider before using TCM herbal products.
+* Ask about the training and experience of the TCM practitioner you are considering. Most states and the District of Columbia have laws regulating acupuncture practice, and most states require certification from the National Certification Commission for Acupuncture and Oriental Medicine. For more information, see NCCIH’s Web page on credentials and licensing of complementary health practitioners.
+* If you are pregnant or nursing or are thinking of using TCM to treat a child, be especially sure to consult your (or the child’s) health care provider.
+* Tell all your health care providers about any complementary or integrative health approaches you use. Give them a full picture of what you do to manage your health. This will help ensure coordinated and safe care.
